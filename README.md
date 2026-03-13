@@ -1,2 +1,4 @@
 # github_tutorial02
-456
+
+
+Hi this is my first repo wtf!
